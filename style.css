@@ -21,6 +21,14 @@ a{color:#C55A72}
 .lcd{height:100%;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
  background:#FFFAF6;border-radius:3px;padding:20px 18px 8px;scrollbar-width:thin;scrollbar-color:#C59E99 transparent}
 
+/* 日本語 / EN の切りかえ */
+html[data-lang=en] .l-ja,html:not([data-lang=en]) .l-en{display:none!important}
+.lang{margin-left:auto;display:flex;gap:4px}
+.lang+.dots{margin-left:10px}
+.lang button{font-family:"Dot",sans-serif;font-size:12px;line-height:1;padding:5px 8px;border-radius:8px;cursor:pointer;
+ border:1.5px solid #C59E99;background:transparent;color:#9A716C}
+html:not([data-lang=en]) .lang [data-l=ja],html[data-lang=en] .lang [data-l=en]{background:#E4919F;border-color:#A0666F;color:#fff}
+
 /* 下の丸いボタン(アプリの きろく/あげる/メニュー と同じ) */
 .keys{display:flex;justify-content:space-around;align-items:flex-end;padding:16px 4px 0}
 .key{display:flex;flex-direction:column;align-items:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
