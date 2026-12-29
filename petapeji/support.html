@@ -3,30 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ぺたぺじ サポート</title>
+<meta name="color-scheme" content="light dark">
+<title>サポート | ぺたぺじ</title>
+<link rel="icon" href="icon.png">
 <style>
-body{margin:0;padding:24px 16px 48px;background:#c0c0c0;color:#000;font:16px/1.8 "Hiragino Sans",sans-serif}
-main{max-width:640px;margin:auto}
-h1{margin:0;padding:8px 12px;background:linear-gradient(90deg,#000080,#0e6fb8);color:#fff;font-size:20px}
-h2{margin:24px 0 4px;font-size:16px}
-p{margin:0;padding:12px;background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080}
+:root{color-scheme:light dark;--back:#fff;--ink:#2b2d30;--sub:#676b70;--line:#e3e4e6}
+@media(prefers-color-scheme:dark){:root{--back:#1c1d1f;--ink:#ececee;--sub:#a2a5aa;--line:#3a3c40}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--back);color:var(--ink);font:400 16px/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+main,header,footer{max-width:720px;margin:auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding-top:32px;font-weight:600}
+header img{width:40px;height:40px;border-radius:9px}
+h1{margin:56px 0 32px;font-size:28px;line-height:1.4;font-weight:600;letter-spacing:.02em}
+h2{margin:56px 0 12px;font-size:18px;line-height:1.6;font-weight:600}
+h3{margin:0;padding:28px 0 8px;font-size:16px;line-height:1.7;font-weight:600;border-top:1px solid var(--line)}
+h2+h3{margin-top:20px}
+h3~h3{margin-top:28px}
+p{margin:0 0 12px}
+ol,ul{margin:0 0 12px;padding-left:1.6em}
+li{margin:0 0 8px;padding-left:.2em}
+li::marker{color:var(--sub)}
+ul{list-style:disc;margin-top:8px}
+ul li{margin-bottom:4px}
+b{font-weight:600}
+a{color:inherit;text-underline-offset:.2em}
+.day{margin-top:56px;color:var(--sub);font-size:14px}
+footer{margin-top:72px;padding-top:20px;padding-bottom:48px;color:var(--sub);font-size:14px}
 </style>
 </head>
 <body>
+<header><img src="icon.png" alt="" width="40" height="40">ぺたぺじ</header>
 <main>
-<h1>ぺたぺじ サポート</h1>
-<h2>ページが動かなくなった</h2>
-<p>「編集」の「…」から「JSを切って開く」を押してください。コードは消えません。直したら「JSを動かす」で戻せます。</p>
-<h2>前のコードに戻したい</h2>
-<p>「編集」の「…」から「前のコード」を開くと、前に実行したコードを10個前まで選べます。</p>
-<h2>外の画像やライブラリが出ない</h2>
-<p>はじめは外と通信できません。「ページ」でページを長押しして「許可」を開き、相手を1つずつ許してください。カメラの映像を許したことのあるページでは、許せません。</p>
-<h2>機種を変える</h2>
-<p>「ページ」の右上の歯車から「バックアップを作る」でファイルを作り、新しいiPhoneの「バックアップから戻す」で開いてください。前からあるページは消えません。合言葉を付けたときは、忘れるとだれにも開けません。</p>
-<h2>問い合わせ</h2>
+<h1>サポート</h1>
+<p class="lead">「ぺたぺじ」の使い方と、よくあるご質問をご案内します。</p>
+
+<h2>対応環境</h2>
+<p>iPhone（iOS 17.0以降）</p>
+
+<h2>よくあるご質問</h2>
+
+<h3>ページを作成するには、どうすればよいですか</h3>
+<ol>
+<li>「<b>作成</b>」を開き、「<b>作りたいもの</b>」に内容を入力します。AIサービスに渡す文章が作成されます。</li>
+<li>「<b>プロンプトをコピー</b>」を押し、ご利用のAIサービスに貼り付けて送信します。</li>
+<li>AIサービスから返されたコードをコピーします。</li>
+<li>「<b>作成</b>」に戻り、「<b>クリップボードから貼り付け</b>」を押します。ページが作成され、「<b>メイン</b>」に表示されます。</li>
+</ol>
+<p>お手元のHTMLをコピーし、手順4から始めることもできます。AIサービスは本アプリに含まれていません。</p>
+
+<h3>ページを編集するには、どうすればよいですか</h3>
+<p>「<b>編集</b>」を開き、「<b>ビジュアル</b>」または「<b>コード</b>」を選択して変更します。変更後に「<b>保存して実行</b>」を押すと、ページに反映されます。</p>
+
+<h3>ページが動作しない、または操作できなくなりました</h3>
+<p>「<b>編集</b>」の右上のメニュー（…）から「<b>JSを切って開く</b>」を選択してください。JavaScriptを停止した状態でページが開きます。コードは削除されません。コードを修正した後、同じメニューの「<b>JSを動かす</b>」で元に戻せます。</p>
+<p>エラーの内容は、「<b>編集</b>」の「<b>コード</b>」にある「<b>コンソール</b>」で確認できます。</p>
+
+<h3>以前のコードに戻すことはできますか</h3>
+<p>ページごとに、最大10件まで戻すことができます。「<b>編集</b>」の右上のメニュー（…）から「<b>前のコード</b>」を開き、戻すコードを選択して「<b>これに戻す</b>」を押します。その後、「<b>保存して実行</b>」を押してください。</p>
+
+<h3>外部の画像やライブラリが表示されません</h3>
+<p>初期状態では、ページは外部と通信できません。次の手順で、通信先を個別に許可してください。</p>
+<ol>
+<li>「<b>ページ</b>」で対象のページを押して開きます。</li>
+<li>「<b>ページ</b>」に戻り、そのページを長押しして「<b>許可</b>」を選択します。</li>
+<li>停止された通信先の「<b>許す</b>」を押すか、「<b>相手を書く</b>」に通信先（例: api.example.com）を入力して「<b>足す</b>」を押します。</li>
+</ol>
+<p>通信を許可すると、ページ内の情報が通信先に送信されることがあります。信頼できる通信先にのみ許可してください。カメラの映像を許可したことのあるページでは、通信を許可できません。その場合は、コードを新しいページに貼り付けてご利用ください。</p>
+
+<h3>許可した内容を変更または取り消すには、どうすればよいですか</h3>
+<p>対象のページを開いた後、「<b>ページ</b>」でそのページを長押しし、「<b>許可</b>」から変更します。「<b>許可</b>」は、現在開いているページにのみ表示されます。カメラおよび位置情報の利用は、iPhoneの「設定」からも変更できます。</p>
+
+<h3>バックアップを作成するには、どうすればよいですか</h3>
+<ol>
+<li>「<b>ページ</b>」の右上にある歯車のボタンを押し、「<b>バックアップを作る</b>」を選択します。</li>
+<li>合言葉を入力して「<b>合言葉を付けて作る</b>」を押します。合言葉を設定しない場合は、「<b>合言葉なしで作る</b>」を押します。</li>
+<li>ファイルの保存先を選択します。</li>
+</ol>
+<p>合言葉をお忘れになった場合、ファイルを開くことはできません。合言葉を設定しないファイルは、入手した方が内容を閲覧できますので、保管場所にご注意ください。</p>
+
+<h3>機種変更の際に、ページを引き継ぐことはできますか</h3>
+<p>以前のiPhoneでバックアップを作成し、そのファイルを新しいiPhoneに移してください。新しいiPhoneの本アプリで、「<b>ページ</b>」の右上にある歯車のボタンから「<b>バックアップから戻す</b>」を選択し、ファイルを開きます。すでにあるページは削除されません。</p>
+<p>通信、位置情報およびカメラの許可は引き継がれません。必要に応じて、改めて許可してください。</p>
+
+<h3>ページを削除するには、どうすればよいですか</h3>
+<p>「<b>ページ</b>」で対象のページを長押しし、「<b>削除</b>」を選択します。ページのコード、入力した内容、写真および保存されたデータが削除され、元に戻すことはできません。必要な場合は、事前にバックアップを作成してください。</p>
+
+<h2>お問い合わせ</h2>
+<p>ご質問および不具合のご報告は、次の電子メールアドレスで受け付けています。</p>
 <p><a href="mailto:cheeelabo@gmail.com">cheeelabo@gmail.com</a></p>
-<h2>プライバシー</h2>
-<p><a href="privacy.html">プライバシーポリシー</a></p>
+<p>不具合の場合は、iPhoneの機種、iOSのバージョン、本アプリのバージョン（「<b>ページ</b>」の右上にある歯車のボタンから開く「<b>設定</b>」の、「<b>アプリ情報</b>」に表示されます。）および発生している状況をお知らせください。お送りいただいた情報は、<a href="privacy.html">プライバシーポリシー</a>に従って取り扱います。</p>
 </main>
+<footer><a href="privacy.html">プライバシーポリシー</a></footer>
 </body>
 </html>
